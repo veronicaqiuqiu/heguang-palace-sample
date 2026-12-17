@@ -1,0 +1,6 @@
+# Keep the repository an explicit allowlist.
+*
+!.gitignore
+!README.md
+!interaction.mjs
+!interaction.test.mjs
